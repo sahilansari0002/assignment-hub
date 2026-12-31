@@ -1,47 +1,24 @@
-<a href="https://github.com/sahilansari0002/hackerthon"><img src="docs/readme-hero.svg" width="100%" alt="Hackathon — Hackathon web pages exploring a simpler assignment submission process, built with HTML and PHP."></a>
+<a name="overview"></a>
+<img src="docs/readme-hero.svg" width="100%" alt="Assignment Hub · Hackathon prototype · HTML · JavaScript · PHP">
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; ✦ &nbsp;
-  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
-  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
-</p>
+<p align="center"><a href="https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/sahilansari0002/"><strong>LinkedIn ↗</strong></a></p>
 
-<a name="about"></a>
+**Assignment Hub** · A student submission prototype connects an animated landing page with notebook and login experiments.
 
-## 01. About
+| Explore | What to look for |
+| :--- | :--- |
+| [`index.html`](index.html) | Start with the assignment overview. |
+| [`final.html`](final.html) | Inspect the animated notebook interface. |
+| [`server.php`](server.php) | Review the server code separately before configuring a backend. |
 
-**Hackathon** — Hackathon web pages exploring a simpler assignment submission process, built with HTML and PHP.
-
-Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
-
-<a name="inside"></a>
-
-## 02. Inside the project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-0b100e?style=for-the-badge&logoColor=c6f24e" alt="HTML"> <img src="https://img.shields.io/badge/PHP-0b100e?style=for-the-badge&logoColor=c6f24e" alt="PHP">
-</p>
-
-- **Repository:** [hackerthon](https://github.com/sahilansari0002/hackerthon)
-- **Tech stack:** HTML, PHP
-- **Live site:** not published from this repository
-
-<a name="setup"></a>
-
-## 03. Run locally
+## Run locally
 
 ```sh
 git clone https://github.com/sahilansari0002/hackerthon.git
 cd hackerthon
 python -m http.server 8000 --bind 127.0.0.1
 ```
-Open [localhost:8000](http://localhost:8000). On Windows, try `py` if `python` isn’t available.
 
-<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
+Open [the local preview](http://127.0.0.1:8000/). This serves the HTML preview only. The PHP handlers need a PHP runtime.
 
-<p align="center">
-  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
-  <a href="#about">Back to top ↑</a>
-</p>
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Connect with Sahil Ali on LinkedIn"></a>
